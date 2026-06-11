@@ -1,0 +1,161 @@
+/* Navbar */
+.Navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(177, 204, 247);
+    font-size: 21px;
+    position: relative;
+}
+
+/* Logo */
+.logo {
+    object-fit: cover;
+    height: 6rem;
+    width: 20rem;
+    border-radius: 10px;
+}
+
+/* Desktop Menu */
+.desktopMenu {
+    margin: 1rem;
+    cursor: pointer;
+    display: flex;
+    list-style-type: none;
+    gap: 40px;
+}
+
+/* FIX hover */
+.desktopMenu :hover {
+    color: blueviolet;
+    font-size: 20px;
+    
+}
+
+/* Button */
+.btn {
+    border: none;
+    background: red;
+    color: white;
+    border-radius: 15px;
+    font-size: 20px;
+    padding: 10px 25px;
+}
+
+/* Links */
+a {
+    color: rgb(248, 247, 249);
+    text-decoration: none;
+}
+
+a:hover {
+    transform: scale(1.05);
+}
+
+/* ✅ Hamburger */
+.hamburger {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* ✅ Mobile Sliding Menu */
+.mobileMenu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 220px;
+    height: 100%;
+    background: #222;
+    display: flex;
+    flex-direction: column;
+    padding-top: 60px;
+    transition: 0.3s ease;
+    z-index: 1000;
+}
+
+.mobileMenu li {
+    list-style: none;
+    padding: 15px;
+    border-bottom: 1px solid #444;
+}
+
+.mobileMenu a {
+    color: white;
+}
+
+/* Slide open */
+.mobileMenu.active {
+    right: 0;
+}
+
+/* 📱 Mobile (up to 767px) */
+@media (max-width: 767px) {
+
+  .Navbar {
+    justify-content: space-between;
+    padding: 0 20px;
+  }
+
+  /* ❌ Hide desktop menu */
+  .desktopMenu {
+    display: none;
+  }
+
+  /* ❌ Hide button */
+  .btn {
+    display: none;
+  }
+
+  /* ✅ Show hamburger */
+  .hamburger {
+    display: block;
+  }
+
+  .logo {
+    width: 12rem;
+    height: auto;
+  }
+}
+
+/* 📱 Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+  .Navbar {
+    flex-direction: row;
+  }
+
+  .desktopMenu {
+    gap: 25px;
+  }
+
+  .logo {
+    width: 15rem;
+  }
+
+  .btn {
+    font-size: 18px;
+    padding: 8px 20px;
+  }
+
+  /* hide hamburger */
+  .hamburger {
+    display: none;
+  }
+}
+
+/* 💻 Desktop */
+@media (min-width: 1024px) {
+
+  .Navbar {
+    flex-direction: row;
+  }
+
+  .desktopMenu {
+    flex-direction: row;
+  }
+
+  .hamburger {
+    display: none;
+  }
+}
