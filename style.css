@@ -1,0 +1,31 @@
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        text-decoration: none;
+        background: transparent;
+        background-image: url(https://img.freepik.com/premium-photo/dark-oxford-blue-abstract-creative-background-design_851755-195741.jpg?semt=ais_hybrid&w=740&q=80);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    body{
+        background: rgb(144, 144, 145);
+        color: white;
+        
+    }
+    /* Tablet View */
+@media (max-width: 1024px) {
+
+ 
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  
+
+
+    p {
+        font-size: 14px;
+        text-align: center;
+    }
+}
